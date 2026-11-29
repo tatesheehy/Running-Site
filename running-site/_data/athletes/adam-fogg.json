@@ -12,7 +12,7 @@
   "flag": "GB",
   "honours": [],
   "seasons": "0",
-  "lastSynced": "2026-11-28",
+  "lastSynced": "2026-11-29",
   "prs": [
     {
       "event": "800m",
@@ -102,6 +102,14 @@
   "club": "x",
   "country": "Great Britain",
   "results": [
+    {
+      "date": "NOV 27",
+      "meet": "Friday Night Under the Lights Road 5K",
+      "event": "5 Kilom Road",
+      "time": "14:27",
+      "place": "13.",
+      "round": "F"
+    },
     {
       "date": "AUG 19",
       "meet": "BMC Record Breaker",
