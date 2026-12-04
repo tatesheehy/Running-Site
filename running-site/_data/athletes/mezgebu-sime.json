@@ -75,7 +75,7 @@
     },
     {
       "date": "SEP 19",
-      "meet": "World Athletics Road Running Championships",
+      "meet": "World Athletics Road Running Championships Copenhagen 2026",
       "event": "5 Kilom Road",
       "time": "13:08",
       "place": "7.",
@@ -147,14 +147,14 @@
     },
     {
       "date": "JAN 10",
-      "meet": "46th World Athletics Cross Country Championships",
+      "meet": "World Athletics Cross Country Championships Tallahasse 2026",
       "event": "Cross Country Senior Race",
       "time": "DNF",
       "place": "",
       "round": "F"
     }
   ],
-  "lastSynced": "2026-12-03",
+  "lastSynced": "2026-12-04",
   "resultsHistory": {
     "2018": [],
     "2019": [],
@@ -312,5 +312,5 @@
       }
     ]
   },
-  "lastHistorySynced": "2026-12-02"
+  "lastHistorySynced": "2026-12-03"
 }
