@@ -12,7 +12,7 @@
   "flag": "FR",
   "honours": [],
   "seasons": "0",
-  "lastSynced": "2026-12-06",
+  "lastSynced": "2026-12-07",
   "prs": [
     {
       "event": "800m",
@@ -90,6 +90,14 @@
   "club": "x",
   "country": "France",
   "results": [
+    {
+      "date": "DEC 6",
+      "meet": "Course de l'Escalade",
+      "event": "Road Race",
+      "time": "21:12",
+      "place": "13.",
+      "round": "F"
+    },
     {
       "date": "SEP 19",
       "meet": "World Athletics Road Running Championships Copenhagen 2026",

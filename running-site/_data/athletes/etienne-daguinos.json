@@ -78,6 +78,14 @@
   ],
   "results": [
     {
+      "date": "DEC 6",
+      "meet": "Maratón Valencia Trinidad Alfonso Zurich",
+      "event": "Marathon",
+      "time": "2:07:48",
+      "place": "19.",
+      "round": "F"
+    },
+    {
       "date": "NOV 8",
       "meet": "Marathon de Bordeaux AG2R La Mondiale - Semi & 10km",
       "event": "10 Kilom Road",
@@ -158,7 +166,7 @@
       "round": "F"
     }
   ],
-  "lastSynced": "2026-12-06",
+  "lastSynced": "2026-12-07",
   "resultsHistory": {
     "2018": [
       {

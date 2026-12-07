@@ -98,6 +98,14 @@
   ],
   "results": [
     {
+      "date": "DEC 6",
+      "meet": "Course de l'Escalade",
+      "event": "Road Race",
+      "time": "20:36",
+      "place": "1.",
+      "round": "F"
+    },
+    {
       "date": "SEP 19",
       "meet": "World Athletics Road Running Championships Copenhagen 2026",
       "event": "5 Kilom Road",
@@ -170,7 +178,7 @@
       "round": "F"
     }
   ],
-  "lastSynced": "2026-12-06",
+  "lastSynced": "2026-12-07",
   "resultsHistory": {
     "2018": [
       {
