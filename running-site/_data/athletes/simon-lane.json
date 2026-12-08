@@ -10,7 +10,7 @@
   "headlineKey": "x",
   "flag": "US",
   "seasons": "x",
-  "lastSynced": "2026-12-07",
+  "lastSynced": "2026-12-08",
   "prs": [
     {
       "event": "800m",
@@ -44,6 +44,14 @@
   "club": "x",
   "country": "United States",
   "results": [
+    {
+      "date": "DEC 4",
+      "meet": "Boston University Sharon Colyear-Danville Season Opener",
+      "event": "3000 m sh",
+      "time": "8:11.61",
+      "place": "10.",
+      "round": "F2"
+    },
     {
       "date": "MAY 23",
       "meet": "NCAA Division III Outdoor Track and Field Championships",
@@ -103,7 +111,7 @@
   ],
   "college": "Haverford",
   "weight": "x",
-  "lastHistorySynced": "2026-12-06",
+  "lastHistorySynced": "2026-12-07",
   "coach": "Matthew Cohen",
   "reviewBody": "x",
   "event": "MIDDLE DISTANCE/DISTANCE",

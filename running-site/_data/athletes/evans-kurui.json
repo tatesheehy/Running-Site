@@ -57,6 +57,14 @@
   ],
   "results": [
     {
+      "date": "DEC 5",
+      "meet": "Boston University Sharon Colyear-Danville Season Opener",
+      "event": "5000 m sh",
+      "time": "13:30.04",
+      "place": "15.",
+      "round": "F1"
+    },
+    {
       "date": "JUN 12",
       "meet": "NCAA Division I Outdoor Track and Field Championships",
       "event": "5000 m",
@@ -145,7 +153,7 @@
       "round": "F1"
     }
   ],
-  "lastSynced": "2026-12-07",
+  "lastSynced": "2026-12-08",
   "resultsHistory": {
     "2018": [],
     "2019": [],
@@ -302,5 +310,5 @@
       }
     ]
   },
-  "lastHistorySynced": "2026-12-06"
+  "lastHistorySynced": "2026-12-07"
 }

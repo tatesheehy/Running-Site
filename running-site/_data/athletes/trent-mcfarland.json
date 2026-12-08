@@ -5,7 +5,7 @@
   "waUrl": "https://worldathletics.org/athletes/united-states/trent-mcfarland-15077970",
   "name": "Trent McFarland",
   "flag": "US",
-  "lastSynced": "2026-12-07",
+  "lastSynced": "2026-12-08",
   "prs": [
     {
       "event": "1500m",
@@ -41,6 +41,14 @@
   "ncaa": false,
   "country": "United States",
   "results": [
+    {
+      "date": "DEC 4",
+      "meet": "Boston University Sharon Colyear-Danville Season Opener",
+      "event": "3000 m sh",
+      "time": "7:44.01",
+      "place": "5.",
+      "round": "F1"
+    },
     {
       "date": "JUL 3",
       "meet": "Prefontaine Classic",
@@ -236,7 +244,7 @@
   ],
   "dob": "2005-06-01",
   "college": "Michigan",
-  "lastHistorySynced": "2026-12-06",
+  "lastHistorySynced": "2026-12-07",
   "event": "MIDDLE DISTANCE",
   "id": "trent-mcfarland",
   "resultsHistory": {

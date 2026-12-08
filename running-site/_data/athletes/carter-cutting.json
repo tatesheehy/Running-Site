@@ -10,7 +10,7 @@
   "headlineKey": "x",
   "flag": "US",
   "seasons": "x",
-  "lastSynced": "2026-12-07",
+  "lastSynced": "2026-12-08",
   "prs": [
     {
       "event": "800m",
@@ -68,6 +68,14 @@
   "club": "x",
   "country": "United States",
   "results": [
+    {
+      "date": "DEC 4",
+      "meet": "Boston University Sharon Colyear-Danville Season Opener",
+      "event": "3000 m sh",
+      "time": "7:58.48",
+      "place": "18.",
+      "round": "F1"
+    },
     {
       "date": "JUL 25",
       "meet": "USA Championships",
@@ -328,7 +336,7 @@
   "dob": "2005-01-10",
   "college": "BYU",
   "weight": "x",
-  "lastHistorySynced": "2026-12-06",
+  "lastHistorySynced": "2026-12-07",
   "coach": "x",
   "reviewBody": "x",
   "event": "MIDDLE DISTANCE",
