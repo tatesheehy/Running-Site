@@ -4,7 +4,7 @@
   "waUrl": "https://worldathletics.org/athletes/kenya/brian-masai-15067660",
   "name": "Brian Masai",
   "flag": "KE",
-  "lastSynced": "2026-12-08",
+  "lastSynced": "2026-12-09",
   "prs": [
     {
       "event": "400m",
@@ -64,6 +64,22 @@
   "ncaa": false,
   "country": "Kenya",
   "results": [
+    {
+      "date": "DEC 4",
+      "meet": "Fastrack Season Opener",
+      "event": "800 m sh",
+      "time": "1:50.04",
+      "place": "1.",
+      "round": "F1"
+    },
+    {
+      "date": "DEC 4",
+      "meet": "Fastrack Season Opener",
+      "event": "Mile sh",
+      "time": "DNS",
+      "place": "",
+      "round": "F1"
+    },
     {
       "date": "JUN 20",
       "meet": "Kenyan Championships Cum Trials for Commonwealth Games",
@@ -338,7 +354,7 @@
     }
   ],
   "dob": "1999-03-02",
-  "lastHistorySynced": "2026-12-07",
+  "lastHistorySynced": "2026-12-08",
   "event": "MIDDLE DISTANCE",
   "id": "brian-masai",
   "resultsHistory": {
