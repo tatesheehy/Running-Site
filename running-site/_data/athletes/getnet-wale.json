@@ -66,6 +66,14 @@
   ],
   "results": [
     {
+      "date": "DEC 12",
+      "meet": "Sharqiyah International Race - Half Marathon",
+      "event": "Half Marathon",
+      "time": "1:02:54",
+      "place": "7.",
+      "round": "F"
+    },
+    {
       "date": "AUG 21",
       "meet": "Athletissima Lausanne",
       "event": "5000 m",
@@ -146,7 +154,7 @@
       "round": "F"
     }
   ],
-  "lastSynced": "2026-12-11",
+  "lastSynced": "2026-12-12",
   "resultsHistory": {
     "2018": [
       {

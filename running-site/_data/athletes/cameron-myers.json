@@ -10,7 +10,7 @@
   "headlineKey": "xx",
   "flag": "AU",
   "seasons": "2",
-  "lastSynced": "2026-12-11",
+  "lastSynced": "2026-12-12",
   "prs": [
     {
       "event": "800m",
@@ -55,6 +55,14 @@
   "club": "xx",
   "country": "Australia",
   "results": [
+    {
+      "date": "DEC 11",
+      "meet": "Zatopek:10",
+      "event": "3000 m",
+      "time": "7:36.09",
+      "place": "1.",
+      "round": "F"
+    },
     {
       "date": "SEP 13",
       "meet": "World Athletics Ultimate Championship",
@@ -226,7 +234,7 @@
   ],
   "dob": "2006-06-09",
   "weight": "150",
-  "lastHistorySynced": "2026-12-10",
+  "lastHistorySynced": "2026-12-11",
   "coach": "xx",
   "reviewBody": "x",
   "event": "MIDDLE DISTANCE",

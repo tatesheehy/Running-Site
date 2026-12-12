@@ -12,7 +12,7 @@
   "headlineKey": "x",
   "flag": "US",
   "seasons": "x",
-  "lastSynced": "2026-12-11",
+  "lastSynced": "2026-12-12",
   "prs": [
     {
       "event": "800m",
@@ -86,6 +86,14 @@
   "club": "x",
   "country": "United States",
   "results": [
+    {
+      "date": "DEC 12",
+      "meet": "Kalakaua Merrie Mile",
+      "event": "Mile Road",
+      "time": "3:56.00",
+      "place": "4.",
+      "round": "F"
+    },
     {
       "date": "SEP 13",
       "meet": "World Athletics Ultimate Championship",
@@ -218,7 +226,7 @@
   "dob": "2002-10-19",
   "college": "North Carolina",
   "weight": "x",
-  "lastHistorySynced": "2026-12-10",
+  "lastHistorySynced": "2026-12-11",
   "coach": "x",
   "reviewBody": "x",
   "event": "MIDDLE DISTANCE/DISTANCE",

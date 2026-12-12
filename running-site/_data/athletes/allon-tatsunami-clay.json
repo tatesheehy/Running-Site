@@ -90,6 +90,14 @@
   ],
   "results": [
     {
+      "date": "DEC 12",
+      "meet": "Kalakaua Merrie Mile",
+      "event": "Mile Road",
+      "time": "4:03.22",
+      "place": "9.",
+      "round": "F"
+    },
+    {
       "date": "JUL 21",
       "meet": "TIPOS P-T-S Meeting",
       "event": "800 m",
@@ -306,7 +314,7 @@
       "round": "F1"
     }
   ],
-  "lastSynced": "2026-12-11",
+  "lastSynced": "2026-12-12",
   "resultsHistory": {
     "2018": [
       {

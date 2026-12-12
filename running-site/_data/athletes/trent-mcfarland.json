@@ -5,7 +5,7 @@
   "waUrl": "https://worldathletics.org/athletes/united-states/trent-mcfarland-15077970",
   "name": "Trent McFarland",
   "flag": "US",
-  "lastSynced": "2026-12-11",
+  "lastSynced": "2026-12-12",
   "prs": [
     {
       "event": "1500m",
@@ -41,6 +41,14 @@
   "ncaa": false,
   "country": "United States",
   "results": [
+    {
+      "date": "DEC 12",
+      "meet": "Kalakaua Merrie Mile",
+      "event": "Mile Road",
+      "time": "4:02.10",
+      "place": "8.",
+      "round": "F"
+    },
     {
       "date": "DEC 4",
       "meet": "Boston University Sharon Colyear-Danville Season Opener",
@@ -244,7 +252,7 @@
   ],
   "dob": "2005-06-01",
   "college": "Michigan",
-  "lastHistorySynced": "2026-12-10",
+  "lastHistorySynced": "2026-12-11",
   "event": "MIDDLE DISTANCE",
   "id": "trent-mcfarland",
   "resultsHistory": {

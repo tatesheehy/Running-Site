@@ -10,7 +10,7 @@
   "headlineKey": "x",
   "flag": "US",
   "seasons": "x",
-  "lastSynced": "2026-12-11",
+  "lastSynced": "2026-12-12",
   "prs": [
     {
       "event": "800m",
@@ -84,6 +84,14 @@
   "club": "x",
   "country": "United States",
   "results": [
+    {
+      "date": "DEC 12",
+      "meet": "Kalakaua Merrie Mile",
+      "event": "Mile Road",
+      "time": "3:52.25",
+      "place": "2.",
+      "round": "F"
+    },
     {
       "date": "NOV 21",
       "meet": "Philadelphia Marathon - Half Marathon @ 8K",
@@ -312,7 +320,7 @@
   "dob": "2003-12-23",
   "college": "Virginia",
   "weight": "x",
-  "lastHistorySynced": "2026-12-10",
+  "lastHistorySynced": "2026-12-11",
   "coach": "x",
   "reviewBody": "x",
   "event": "MIDDLE DISTANCE/DISTANCE",

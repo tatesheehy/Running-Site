@@ -13,7 +13,7 @@
   "headlineKey": "x",
   "flag": "AU",
   "seasons": "x",
-  "lastSynced": "2026-12-11",
+  "lastSynced": "2026-12-12",
   "prs": [
     {
       "event": "800m",
@@ -90,6 +90,14 @@
   "ncaa": false,
   "country": "Australia",
   "results": [
+    {
+      "date": "DEC 12",
+      "meet": "Kalakaua Merrie Mile",
+      "event": "Mile Road",
+      "time": "3:58.87",
+      "place": "5.",
+      "round": "F"
+    },
     {
       "date": "SEP 19",
       "meet": "World Athletics Road Running Championships Copenhagen 2026",

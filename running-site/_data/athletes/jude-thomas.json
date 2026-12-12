@@ -12,7 +12,7 @@
   "flag": "AU",
   "honours": [],
   "seasons": "0",
-  "lastSynced": "2026-12-11",
+  "lastSynced": "2026-12-12",
   "prs": [
     {
       "event": "800m",
@@ -70,6 +70,14 @@
   "club": "x",
   "country": "Australia",
   "results": [
+    {
+      "date": "DEC 11",
+      "meet": "Zatopek:10",
+      "event": "3000 m",
+      "time": "7:46.77",
+      "place": "3.",
+      "round": "F"
+    },
     {
       "date": "OCT 25",
       "meet": "Strait Link Burnie10",

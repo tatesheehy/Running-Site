@@ -9,7 +9,7 @@
   "headlineKey": "x",
   "flag": "US",
   "seasons": "x",
-  "lastSynced": "2026-12-11",
+  "lastSynced": "2026-12-12",
   "prs": [
     {
       "event": "800m",
@@ -75,6 +75,14 @@
   "club": "x",
   "country": "United States",
   "results": [
+    {
+      "date": "DEC 12",
+      "meet": "Kalakaua Merrie Mile",
+      "event": "Mile Road",
+      "time": "4:03.55",
+      "place": "10.",
+      "round": "F"
+    },
     {
       "date": "JAN 24",
       "meet": "New Balance Indoor Grand Prix",
