@@ -94,6 +94,14 @@
   ],
   "results": [
     {
+      "date": "DEC 12",
+      "meet": "USA Cross Country Championships",
+      "event": "Cross Country",
+      "time": "29:35",
+      "place": "2.",
+      "round": "F"
+    },
+    {
       "date": "OCT 31",
       "meet": "Abbott Dash to the Finish Line 5K",
       "event": "5 Kilom Road",
@@ -190,7 +198,7 @@
       "round": "F1"
     }
   ],
-  "lastSynced": "2026-12-12",
+  "lastSynced": "2026-12-13",
   "resultsHistory": {
     "2018": [],
     "2019": [
@@ -832,5 +840,5 @@
       }
     ]
   },
-  "lastHistorySynced": "2026-12-11"
+  "lastHistorySynced": "2026-12-12"
 }

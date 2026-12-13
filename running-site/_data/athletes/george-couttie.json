@@ -18,7 +18,7 @@
     }
   ],
   "seasons": null,
-  "lastSynced": "2026-12-12",
+  "lastSynced": "2026-12-13",
   "prs": [
     {
       "event": "800m",
@@ -80,6 +80,14 @@
   "club": null,
   "country": "Great Britain & N.I.",
   "results": [
+    {
+      "date": "DEC 13",
+      "meet": "32nd SPAR European Cross Country Championships",
+      "event": "Cross Country U23 Race",
+      "time": "18:45",
+      "place": "5.",
+      "round": "F"
+    },
     {
       "date": "DEC 4",
       "meet": "Boston University Sharon Colyear-Danville Season Opener",
@@ -235,7 +243,7 @@
   ],
   "dob": "15 JAN 2005",
   "weight": null,
-  "lastHistorySynced": "2026-12-11",
+  "lastHistorySynced": "2026-12-12",
   "coach": null,
   "reviewBody": null,
   "event": "1500m",

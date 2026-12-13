@@ -12,7 +12,7 @@
   "flag": "AT",
   "honours": [],
   "seasons": "0",
-  "lastSynced": "2026-12-12",
+  "lastSynced": "2026-12-13",
   "prs": [
     {
       "event": "200m",
@@ -83,6 +83,14 @@
   "country": "Austria",
   "results": [
     {
+      "date": "DEC 13",
+      "meet": "1. VCM Winterlauf",
+      "event": "5 Kilom Road",
+      "time": "15:13",
+      "place": "1.",
+      "round": "F"
+    },
+    {
       "date": "AUG 14",
       "meet": "European Athletics Championships",
       "event": "1500 m",
@@ -150,7 +158,7 @@
   "dob": "1989-12-18",
   "college": "",
   "weight": "x",
-  "lastHistorySynced": "2026-12-11",
+  "lastHistorySynced": "2026-12-12",
   "coach": "x",
   "reviewBody": "x",
   "event": "MIDDLE DISTANCE",

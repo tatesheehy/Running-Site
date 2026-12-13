@@ -12,7 +12,7 @@
   "flag": "FR",
   "honours": [],
   "seasons": "0",
-  "lastSynced": "2026-12-12",
+  "lastSynced": "2026-12-13",
   "prs": [
     {
       "event": "400m",
@@ -70,6 +70,14 @@
   "club": "x",
   "country": "France",
   "results": [
+    {
+      "date": "DEC 13",
+      "meet": "32nd SPAR European Cross Country Championships",
+      "event": "Cross Country Senior Race",
+      "time": "22:59",
+      "place": "8.",
+      "round": "F"
+    },
     {
       "date": "NOV 8",
       "meet": "Marathon de Bordeaux AG2R La Mondiale - Semi & 10km",

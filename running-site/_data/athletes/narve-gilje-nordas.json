@@ -95,7 +95,7 @@
     }
   ],
   "seasons": null,
-  "lastSynced": "2026-12-12",
+  "lastSynced": "2026-12-13",
   "prs": [
     {
       "event": "800m",
@@ -161,6 +161,14 @@
   "club": null,
   "country": "Norway",
   "results": [
+    {
+      "date": "DEC 13",
+      "meet": "32nd SPAR European Cross Country Championships",
+      "event": "Cross Country Senior Race",
+      "time": "23:06",
+      "place": "14.",
+      "round": "F"
+    },
     {
       "date": "OCT 17",
       "meet": "Hytteplanmila",

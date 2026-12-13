@@ -98,6 +98,14 @@
   ],
   "results": [
     {
+      "date": "DEC 12",
+      "meet": "USA Cross Country Championships",
+      "event": "Cross Country",
+      "time": "29:34",
+      "place": "1.",
+      "round": "F"
+    },
+    {
       "date": "NOV 26",
       "meet": "Manchester Road Race",
       "event": "Road Race",
@@ -186,7 +194,7 @@
       "round": "F"
     }
   ],
-  "lastSynced": "2026-12-12",
+  "lastSynced": "2026-12-13",
   "resultsHistory": {
     "2018": [
       {
