@@ -7,7 +7,7 @@
   "photo": "",
   "photoBackground": "#111111",
   "event": "MIDDLE DISTANCE",
-  "age": "17",
+  "age": "18",
   "dob": "2008-12-19",
   "height": "x",
   "weight": "x",
@@ -166,7 +166,7 @@
       "round": "F"
     }
   ],
-  "lastSynced": "2026-12-13",
+  "lastSynced": "2026-12-19",
   "resultsHistory": {
     "2018": [],
     "2019": [],
@@ -299,5 +299,5 @@
       }
     ]
   },
-  "lastHistorySynced": "2026-12-12"
+  "lastHistorySynced": "2026-12-18"
 }
